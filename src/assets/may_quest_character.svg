@@ -1,0 +1,36 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pink Hood Background -->
+  <path d="M 60 12 C 34 12, 22 28, 22 58 C 22 84, 38 100, 60 100 C 80 100, 98 84, 98 58 C 98 28, 84 12, 60 12 Z" fill="#FFA6DB"/>
+  
+  <!-- Draped Scarf Fold at Neck -->
+  <path d="M 44 80 C 38 94, 50 108, 68 108 C 80 108, 86 98, 84 82 Z" fill="#FF8ECF"/>
+
+  <!-- Blue Shirt at Bottom -->
+  <path d="M 28 96 C 28 88, 40 82, 60 82 C 78 82, 90 88, 90 96 L 90 120 L 28 120 Z" fill="#00A6FF"/>
+
+  <!-- Face Skin Oval -->
+  <ellipse cx="64" cy="56" rx="21" ry="23" fill="#E89674"/>
+
+  <!-- Hair Swoosh Bangs at Top Left Forehead -->
+  <path d="M 38 40 C 38 26, 52 18, 68 18 C 78 18, 84 26, 84 32 C 70 28, 50 34, 40 46 Z" fill="#303030"/>
+
+  <!-- Big Sparkly Eye (Right) -->
+  <ellipse cx="70" cy="50" rx="7" ry="9" fill="#242424"/>
+  <circle cx="68" cy="46" r="3" fill="#FFFFFF"/>
+  <circle cx="72" cy="52" r="1.5" fill="#FFFFFF"/>
+
+  <!-- Sparkly Eye (Left) -->
+  <ellipse cx="54" cy="48" rx="5" ry="7" fill="#242424"/>
+  <circle cx="53" cy="45" r="2" fill="#FFFFFF"/>
+
+  <!-- Mouth 'O' Expression -->
+  <ellipse cx="70" cy="65" rx="3" ry="4" fill="#242424"/>
+
+  <!-- Hand Skin -->
+  <ellipse cx="36" cy="72" rx="7" ry="9" fill="#E89674" transform="rotate(-20 36 72)"/>
+
+  <!-- Cyan Butterfly -->
+  <ellipse cx="28" cy="56" rx="7" ry="9" fill="#00C3FF" transform="rotate(-30 28 56)"/>
+  <ellipse cx="24" cy="64" rx="5" ry="6" fill="#0099EE" transform="rotate(-10 24 64)"/>
+  <circle cx="28" cy="56" r="2" fill="#0077CC"/>
+</svg>
